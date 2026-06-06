@@ -1,0 +1,25 @@
+/*
+Theme Name: SWR Theme
+Description: The Straight Wharf Restaurant Theme is a child theme of Twentyten. It's been custom made for Straight Wharf Restaurant.
+Author: Straight Wharf Restaurant
+Template: twentyten
+Version: 1.0
+*/
+
+/* `XHTML, HTML4, HTML5 Reset
+----------------------------------------------------------------------------------------------------*/
+
+/*-  reset styles
+----------------------------------------------------------------------*/
+@import url("css/reset.css");
+
+
+/*-  import core styles and fonts
+----------------------------------------------------------------------*/
+@import url("css/font-cochin.css");
+@import url("css/core.css");
+
+/*-  import mobile device specific styles
+----------------------------------------------------------------------*/
+/* small screens */
+@import url("css/small-screen.css");
