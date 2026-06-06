@@ -1,0 +1,6 @@
+# Archived static copies — do not index.
+# Note: for a GitHub Pages *project* site this file lives at a subpath and is
+# not authoritative; the per-page <meta name="robots" content="noindex,...">
+# tags are the binding signal. This file is defense-in-depth.
+User-agent: *
+Disallow: /
